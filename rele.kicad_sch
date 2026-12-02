@@ -5,7 +5,7 @@
 	(uuid "30592e2c-2f74-42ae-9c76-9595bd615c06")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Amplifier_Operational:MCP6022"
+		(symbol "Amplifier_Operational:LM358"
 			(pin_names
 				(offset 0.127)
 			)
@@ -25,7 +25,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "MCP6022"
+			(property "Value" "LM358"
 				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -47,7 +47,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "http://ww1.microchip.com/downloads/en/devicedoc/20001685e.pdf"
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2904-n.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -58,7 +58,7 @@
 					)
 				)
 			)
-			(property "Description" "Dual Operational Amplifiers, Rail-to-Rail Input/Output, DIP-8/SOIC-8/TSSOP-8"
+			(property "Description" "Low-Power, Dual Operational Amplifiers, DIP-8/SOIC-8/TO-99-8"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -79,7 +79,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "dual opamp rail-to-rail"
+			(property "ki_keywords" "dual opamp"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -101,7 +101,7 @@
 					)
 				)
 			)
-			(symbol "MCP6022_1_1"
+			(symbol "LM358_1_1"
 				(polyline
 					(pts
 						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
@@ -169,7 +169,7 @@
 					)
 				)
 			)
-			(symbol "MCP6022_2_1"
+			(symbol "LM358_2_1"
 				(polyline
 					(pts
 						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
@@ -237,7 +237,7 @@
 					)
 				)
 			)
-			(symbol "MCP6022_3_1"
+			(symbol "LM358_3_1"
 				(pin power_in line
 					(at -2.54 -7.62 90)
 					(length 3.81)
@@ -1934,12 +1934,6 @@
 		)
 	)
 	(junction
-		(at 48.26 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "13b6d8e1-722c-4b1d-8e5f-ab00e2165447")
-	)
-	(junction
 		(at 39.37 33.02)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1968,6 +1962,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "56ec535c-c890-4120-987b-512ad7df83dd")
+	)
+	(junction
+		(at 48.26 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5f531598-4040-4046-b345-57b96f211c56")
 	)
 	(junction
 		(at 207.01 125.73)
@@ -2024,6 +2024,12 @@
 		(uuid "9142f54e-8e70-4968-ad3f-b002880cadea")
 	)
 	(junction
+		(at 82.55 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "94e8f497-94db-4fe5-b2c2-8290d03fe117")
+	)
+	(junction
 		(at 195.58 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2052,12 +2058,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c53972b8-1759-4490-bb6f-5903f12733f3")
-	)
-	(junction
-		(at 82.55 68.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cbf30a1d-58e2-4c85-9679-a6e697706edb")
 	)
 	(junction
 		(at 149.86 125.73)
@@ -2124,6 +2124,16 @@
 			(type default)
 		)
 		(uuid "08b30dba-43f0-4f67-8713-0f343fa70618")
+	)
+	(wire
+		(pts
+			(xy 48.26 68.58) (xy 48.26 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a04a8b6-8525-461b-87a1-1a80b1a0fe95")
 	)
 	(wire
 		(pts
@@ -2194,6 +2204,16 @@
 			(type default)
 		)
 		(uuid "184316b6-7a80-4c20-a3e4-2cb201a6e989")
+	)
+	(wire
+		(pts
+			(xy 82.55 76.2) (xy 82.55 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1969d49b-841d-4cb3-92ed-db3368e6d74f")
 	)
 	(wire
 		(pts
@@ -2347,6 +2367,16 @@
 	)
 	(wire
 		(pts
+			(xy 48.26 68.58) (xy 115.57 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3772c653-eea6-4a4c-aae5-476d5e68d087")
+	)
+	(wire
+		(pts
 			(xy 101.6 128.27) (xy 102.87 128.27)
 		)
 		(stroke
@@ -2374,6 +2404,16 @@
 			(type default)
 		)
 		(uuid "3ba05d53-c73c-4eba-aac5-c65288c4848f")
+	)
+	(wire
+		(pts
+			(xy 82.55 76.2) (xy 115.57 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ba4217d-d814-496b-aa68-df61969d4c77")
 	)
 	(wire
 		(pts
@@ -2427,7 +2467,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 66.04) (xy 82.55 123.19)
+			(xy 82.55 66.04) (xy 82.55 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2667,16 +2707,6 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 68.58) (xy 115.57 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9c31f384-716f-4079-af7b-da10041fa36a")
-	)
-	(wire
-		(pts
 			(xy 82.55 21.59) (xy 82.55 22.86)
 		)
 		(stroke
@@ -2877,7 +2907,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 66.04) (xy 48.26 133.35)
+			(xy 48.26 66.04) (xy 48.26 68.58)
 		)
 		(stroke
 			(width 0)
@@ -3054,16 +3084,6 @@
 			(type default)
 		)
 		(uuid "f2a8b9c0-f3c0-4e1f-ba2f-c0446d795151")
-	)
-	(wire
-		(pts
-			(xy 48.26 76.2) (xy 115.57 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f617db08-9a6c-4d54-81b1-e1bb8bc805fe")
 	)
 	(wire
 		(pts
@@ -3467,10 +3487,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "R133")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "R130")
 					(unit 1)
@@ -3487,13 +3503,125 @@
 					(reference "R131")
 					(unit 1)
 				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "R134")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
 					(reference "R132")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:LM358")
+		(at 196.85 68.58 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0f072f47-a70a-4df7-88af-8d648eb7c0d0")
+		(property "Reference" "U8"
+			(at 195.58 67.3099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LM358"
+			(at 195.58 69.8499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+			(at 196.85 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2904-n.pdf"
+			(at 196.85 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Low-Power, Dual Operational Amplifiers, DIP-8/SOIC-8/TO-99-8"
+			(at 196.85 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "a7f2351e-95b6-4e7b-9ef4-8b8b41c3fb01")
+		)
+		(pin "6"
+			(uuid "3427fb74-3a79-4a8c-8aba-192fb1f28e3e")
+		)
+		(pin "3"
+			(uuid "ee54e81a-0e7f-4122-ba90-47011f5fccbf")
+		)
+		(pin "5"
+			(uuid "df0edcf4-c20f-49ef-a9e4-a3352da40f6e")
+		)
+		(pin "2"
+			(uuid "d2b7ec21-0fb4-4505-9667-29c209ec6da4")
+		)
+		(pin "1"
+			(uuid "e420f192-8843-4f32-bb4c-ef637017b98d")
+		)
+		(pin "8"
+			(uuid "1240a416-b62a-4824-b68e-2eaeba4c82d8")
+		)
+		(pin "4"
+			(uuid "63a1c3b6-41db-4832-8994-7f8986b2a99a")
+		)
+		(instances
+			(project "attenuator_v3"
+				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
+					(reference "U10")
+					(unit 3)
+				)
+				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/1a7bf377-7f00-438c-adfc-21aee592535f"
+					(reference "U9")
+					(unit 3)
+				)
+				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/7d1c109f-896e-4f0d-8281-fce3c7ca2498"
+					(reference "U8")
+					(unit 3)
+				)
+				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
+					(reference "U11")
+					(unit 3)
+				)
+				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
+					(reference "U12")
+					(unit 3)
 				)
 			)
 		)
@@ -3758,10 +3886,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "R77")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "R74")
 					(unit 1)
@@ -3776,10 +3900,6 @@
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
 					(reference "R75")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "R78")
 					(unit 1)
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
@@ -3900,10 +4020,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "Q25")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "Q19")
 					(unit 1)
@@ -3918,10 +4034,6 @@
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
 					(reference "Q21")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "Q27")
 					(unit 1)
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
@@ -4002,10 +4114,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "#PWR0103")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "#PWR0100")
 					(unit 1)
@@ -4020,10 +4128,6 @@
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
 					(reference "#PWR0101")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "#PWR0104")
 					(unit 1)
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
@@ -4293,10 +4397,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "R63")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "R60")
 					(unit 1)
@@ -4311,10 +4411,6 @@
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
 					(reference "R61")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "R64")
 					(unit 1)
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
@@ -4584,10 +4680,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "R119")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "R116")
 					(unit 1)
@@ -4602,10 +4694,6 @@
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
 					(reference "R117")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "R120")
 					(unit 1)
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
@@ -4647,7 +4735,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-15_P5.08mm_Vertical_AnodeUp"
+		(property "Footprint" "Diode_THT:D_DO-15_P3.81mm_Vertical_AnodeUp"
 			(at 77.47 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -4688,10 +4776,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "D12")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "D6")
 					(unit 1)
@@ -4708,10 +4792,6 @@
 					(reference "D8")
 					(unit 1)
 				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "D14")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
 					(reference "D10")
 					(unit 1)
@@ -4720,131 +4800,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Amplifier_Operational:MCP6022")
-		(at 167.64 69.85 0)
-		(unit 2)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1ae620d5-1bf1-4da0-b5d8-5ca47326539a")
-		(property "Reference" "U1"
-			(at 167.64 59.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MCP6022"
-			(at 167.64 62.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 167.64 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://ww1.microchip.com/downloads/en/devicedoc/20001685e.pdf"
-			(at 167.64 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Dual Operational Amplifiers, Rail-to-Rail Input/Output, DIP-8/SOIC-8/TSSOP-8"
-			(at 167.64 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "8"
-			(uuid "3c05b0b1-ce81-42c3-8da3-f5c53e56265e")
-		)
-		(pin "3"
-			(uuid "e665295b-702a-487f-9f15-68ca9b6223fd")
-		)
-		(pin "7"
-			(uuid "5ff1fc14-f3b2-4330-a8bb-00a7e177b835")
-		)
-		(pin "4"
-			(uuid "560c3cef-df00-4e99-9fb7-ce6ee078f485")
-		)
-		(pin "2"
-			(uuid "7216a463-908b-4e46-ae21-1750e0dd0f13")
-		)
-		(pin "6"
-			(uuid "e9d050fc-e285-4020-a6e3-ad2ee6d09ab9")
-		)
-		(pin "5"
-			(uuid "bb1bde54-0464-4b06-a2f7-c12b7e3ce948")
-		)
-		(pin "1"
-			(uuid "e2f5f04e-7b03-4a38-bbff-23cb9d4a299c")
-		)
-		(instances
-			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "U6")
-					(unit 2)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
-					(reference "U3")
-					(unit 2)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/1a7bf377-7f00-438c-adfc-21aee592535f"
-					(reference "U2")
-					(unit 2)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/7d1c109f-896e-4f0d-8281-fce3c7ca2498"
-					(reference "U1")
-					(unit 2)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
-					(reference "U4")
-					(unit 2)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "U7")
-					(unit 2)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
-					(reference "U5")
-					(unit 2)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "PCM_JLCPCB-Resistors:1206,0Ω")
 		(at 111.76 54.61 0)
-		(mirror x)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4854,7 +4812,7 @@
 		(dnp no)
 		(uuid "31876d27-d8ab-4ede-9a58-99cec38fc2ec")
 		(property "Reference" "R149"
-			(at 115.57 54.61 90)
+			(at 107.95 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4874,7 +4832,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
-			(at 109.982 54.61 90)
+			(at 113.538 54.61 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5101,10 +5059,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "R154")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "R151")
 					(unit 1)
@@ -5119,10 +5073,6 @@
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
 					(reference "R152")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "R155")
 					(unit 1)
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
@@ -5203,10 +5153,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "#PWR017")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "#PWR08")
 					(unit 1)
@@ -5221,10 +5167,6 @@
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
 					(reference "#PWR011")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "#PWR020")
 					(unit 1)
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
@@ -5305,10 +5247,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "#PWR053")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "#PWR042")
 					(unit 1)
@@ -5323,10 +5261,6 @@
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
 					(reference "#PWR051")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "#PWR054")
 					(unit 1)
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
@@ -5596,10 +5530,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "R95")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "R86")
 					(unit 1)
@@ -5614,10 +5544,6 @@
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
 					(reference "R89")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "R98")
 					(unit 1)
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
@@ -5698,10 +5624,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "#PWR0114")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "#PWR0111")
 					(unit 1)
@@ -5718,137 +5640,9 @@
 					(reference "#PWR0112")
 					(unit 1)
 				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "#PWR0115")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
 					(reference "#PWR0113")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Amplifier_Operational:MCP6022")
-		(at 204.47 73.66 0)
-		(unit 3)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "495164a7-47e1-47a0-aa46-bfc21516644b")
-		(property "Reference" "U1"
-			(at 203.2 72.3899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MCP6022"
-			(at 203.2 74.9299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 204.47 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://ww1.microchip.com/downloads/en/devicedoc/20001685e.pdf"
-			(at 204.47 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Dual Operational Amplifiers, Rail-to-Rail Input/Output, DIP-8/SOIC-8/TSSOP-8"
-			(at 204.47 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "8"
-			(uuid "3c05b0b1-ce81-42c3-8da3-f5c53e56265f")
-		)
-		(pin "3"
-			(uuid "e665295b-702a-487f-9f15-68ca9b6223fe")
-		)
-		(pin "7"
-			(uuid "5ff1fc14-f3b2-4330-a8bb-00a7e177b836")
-		)
-		(pin "4"
-			(uuid "560c3cef-df00-4e99-9fb7-ce6ee078f486")
-		)
-		(pin "2"
-			(uuid "7216a463-908b-4e46-ae21-1750e0dd0f14")
-		)
-		(pin "6"
-			(uuid "e9d050fc-e285-4020-a6e3-ad2ee6d09aba")
-		)
-		(pin "5"
-			(uuid "bb1bde54-0464-4b06-a2f7-c12b7e3ce949")
-		)
-		(pin "1"
-			(uuid "e2f5f04e-7b03-4a38-bbff-23cb9d4a299d")
-		)
-		(instances
-			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "U6")
-					(unit 3)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
-					(reference "U3")
-					(unit 3)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/1a7bf377-7f00-438c-adfc-21aee592535f"
-					(reference "U2")
-					(unit 3)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/7d1c109f-896e-4f0d-8281-fce3c7ca2498"
-					(reference "U1")
-					(unit 3)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
-					(reference "U4")
-					(unit 3)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "U7")
-					(unit 3)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
-					(reference "U5")
-					(unit 3)
 				)
 			)
 		)
@@ -5964,10 +5758,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "Q13")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "Q10")
 					(unit 1)
@@ -5982,10 +5772,6 @@
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
 					(reference "Q11")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "Q14")
 					(unit 1)
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
@@ -6255,10 +6041,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "R126")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "R123")
 					(unit 1)
@@ -6273,10 +6055,6 @@
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
 					(reference "R124")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "R127")
 					(unit 1)
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
@@ -6397,10 +6175,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "Q26")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "Q20")
 					(unit 1)
@@ -6417,10 +6191,6 @@
 					(reference "Q22")
 					(unit 1)
 				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "Q28")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
 					(reference "Q24")
 					(unit 1)
@@ -6431,7 +6201,7 @@
 	(symbol
 		(lib_id "PCM_JLCPCB-Resistors:1206,0Ω")
 		(at 39.37 27.94 0)
-		(mirror y)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6441,7 +6211,7 @@
 		(dnp no)
 		(uuid "62f2d655-587b-4eb1-8145-d4ce518cd5d5")
 		(property "Reference" "R81"
-			(at 35.56 27.94 90)
+			(at 43.18 27.94 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6461,7 +6231,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
-			(at 41.148 27.94 90)
+			(at 37.592 27.94 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6688,10 +6458,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "R96")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "R87")
 					(unit 1)
@@ -6706,10 +6472,6 @@
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
 					(reference "R90")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "R99")
 					(unit 1)
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
@@ -6978,10 +6740,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "R47")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "R23")
 					(unit 1)
@@ -6998,10 +6756,6 @@
 					(reference "R31")
 					(unit 1)
 				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "R55")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
 					(reference "R39")
 					(unit 1)
@@ -7012,7 +6766,7 @@
 	(symbol
 		(lib_id "PCM_JLCPCB-Resistors:1206,0Ω")
 		(at 73.66 27.94 0)
-		(mirror y)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7022,7 +6776,7 @@
 		(dnp no)
 		(uuid "7f3de775-60c1-4d43-8d2c-6b15da44175f")
 		(property "Reference" "R65"
-			(at 69.85 27.94 90)
+			(at 77.47 27.94 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7042,7 +6796,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
-			(at 75.438 27.94 90)
+			(at 71.882 27.94 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7269,10 +7023,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "R70")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "R67")
 					(unit 1)
@@ -7287,10 +7037,6 @@
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
 					(reference "R68")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "R71")
 					(unit 1)
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
@@ -7460,10 +7206,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "K12")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "K6")
 					(unit 1)
@@ -7480,10 +7222,6 @@
 					(reference "K8")
 					(unit 1)
 				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "K14")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
 					(reference "K10")
 					(unit 1)
@@ -7493,7 +7231,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_TVS")
-		(at 53.34 118.11 90)
+		(at 53.34 118.11 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -7504,7 +7242,7 @@
 		(dnp no)
 		(uuid "89d7bad4-8a8d-4e2e-92dd-0a766f3efdfd")
 		(property "Reference" "D1"
-			(at 46.99 118.11 0)
+			(at 59.69 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7514,7 +7252,7 @@
 			)
 		)
 		(property "Value" "D_TVS"
-			(at 49.53 118.11 0)
+			(at 57.15 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7523,7 +7261,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-15_P5.08mm_Vertical_AnodeUp"
+		(property "Footprint" "Diode_THT:D_DO-15_P3.81mm_Vertical_AnodeUp"
 			(at 53.34 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -7564,10 +7302,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "D11")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "D5")
 					(unit 1)
@@ -7582,10 +7316,6 @@
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
 					(reference "D7")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "D13")
 					(unit 1)
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
@@ -7666,10 +7396,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "#PWR096")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "#PWR093")
 					(unit 1)
@@ -7684,10 +7410,6 @@
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
 					(reference "#PWR094")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "#PWR097")
 					(unit 1)
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
@@ -7768,10 +7490,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "#PWR070")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "#PWR067")
 					(unit 1)
@@ -7786,10 +7504,6 @@
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
 					(reference "#PWR068")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "#PWR071")
 					(unit 1)
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
@@ -8059,10 +7773,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "R46")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "R22")
 					(unit 1)
@@ -8077,10 +7787,6 @@
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
 					(reference "R30")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "R54")
 					(unit 1)
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
@@ -8350,10 +8056,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "R105")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "R102")
 					(unit 1)
@@ -8370,12 +8072,102 @@
 					(reference "R103")
 					(unit 1)
 				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "R106")
+				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
+					(reference "R104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 194.31 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a7c580ff-c501-46fd-9ed7-94235309ac87")
+		(property "Reference" "#PWR079"
+			(at 194.31 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC"
+			(at 194.31 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 194.31 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 194.31 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2cdbbc1c-1380-408f-99d5-3f4765f03c20")
+		)
+		(instances
+			(project "attenuator_v3"
+				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
+					(reference "#PWR081")
+					(unit 1)
+				)
+				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/1a7bf377-7f00-438c-adfc-21aee592535f"
+					(reference "#PWR080")
+					(unit 1)
+				)
+				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/7d1c109f-896e-4f0d-8281-fce3c7ca2498"
+					(reference "#PWR079")
+					(unit 1)
+				)
+				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
+					(reference "#PWR082")
 					(unit 1)
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
-					(reference "R104")
+					(reference "#PWR083")
 					(unit 1)
 				)
 			)
@@ -8492,10 +8284,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "Q6")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "Q3")
 					(unit 1)
@@ -8510,10 +8298,6 @@
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
 					(reference "Q4")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "Q7")
 					(unit 1)
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
@@ -8783,10 +8567,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "R42")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "R18")
 					(unit 1)
@@ -8801,10 +8581,6 @@
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
 					(reference "R26")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "R50")
 					(unit 1)
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
@@ -8885,10 +8661,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "#PWR026")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "#PWR023")
 					(unit 1)
@@ -8905,12 +8677,102 @@
 					(reference "#PWR024")
 					(unit 1)
 				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "#PWR027")
+				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
+					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 194.31 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b91cf118-d476-40c3-80a9-480823ec9468")
+		(property "Reference" "#PWR055"
+			(at 194.31 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 194.31 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 194.31 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 194.31 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "17b06f92-3b60-4898-8f0c-ef3ece7cf471")
+		)
+		(instances
+			(project "attenuator_v3"
+				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
+					(reference "#PWR057")
+					(unit 1)
+				)
+				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/1a7bf377-7f00-438c-adfc-21aee592535f"
+					(reference "#PWR056")
+					(unit 1)
+				)
+				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/7d1c109f-896e-4f0d-8281-fce3c7ca2498"
+					(reference "#PWR055")
+					(unit 1)
+				)
+				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
+					(reference "#PWR058")
 					(unit 1)
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
-					(reference "#PWR025")
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -9176,10 +9038,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "R147")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "R144")
 					(unit 1)
@@ -9194,10 +9052,6 @@
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
 					(reference "R145")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "R148")
 					(unit 1)
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
@@ -9467,10 +9321,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "R140")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "R137")
 					(unit 1)
@@ -9485,10 +9335,6 @@
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
 					(reference "R138")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "R141")
 					(unit 1)
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
@@ -9758,10 +9604,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "R94")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "R85")
 					(unit 1)
@@ -9778,13 +9620,237 @@
 					(reference "R88")
 					(unit 1)
 				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "R97")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
 					(reference "R91")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:LM358")
+		(at 133.35 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c152b54c-3315-4385-86c7-cefda86d1d8f")
+		(property "Reference" "U8"
+			(at 133.35 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LM358"
+			(at 133.35 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+			(at 133.35 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2904-n.pdf"
+			(at 133.35 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Low-Power, Dual Operational Amplifiers, DIP-8/SOIC-8/TO-99-8"
+			(at 133.35 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "a7f2351e-95b6-4e7b-9ef4-8b8b41c3fb02")
+		)
+		(pin "6"
+			(uuid "3427fb74-3a79-4a8c-8aba-192fb1f28e3f")
+		)
+		(pin "3"
+			(uuid "ee54e81a-0e7f-4122-ba90-47011f5fccc0")
+		)
+		(pin "5"
+			(uuid "df0edcf4-c20f-49ef-a9e4-a3352da40f6f")
+		)
+		(pin "2"
+			(uuid "d2b7ec21-0fb4-4505-9667-29c209ec6da5")
+		)
+		(pin "1"
+			(uuid "e420f192-8843-4f32-bb4c-ef637017b98e")
+		)
+		(pin "8"
+			(uuid "1240a416-b62a-4824-b68e-2eaeba4c82d9")
+		)
+		(pin "4"
+			(uuid "63a1c3b6-41db-4832-8994-7f8986b2a99b")
+		)
+		(instances
+			(project "attenuator_v3"
+				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
+					(reference "U10")
+					(unit 1)
+				)
+				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/1a7bf377-7f00-438c-adfc-21aee592535f"
+					(reference "U9")
+					(unit 1)
+				)
+				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/7d1c109f-896e-4f0d-8281-fce3c7ca2498"
+					(reference "U8")
+					(unit 1)
+				)
+				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
+					(reference "U11")
+					(unit 1)
+				)
+				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
+					(reference "U12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:LM358")
+		(at 167.64 69.85 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c46017b1-2275-4857-be67-26e878af90f7")
+		(property "Reference" "U8"
+			(at 167.64 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LM358"
+			(at 167.64 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+			(at 167.64 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2904-n.pdf"
+			(at 167.64 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Low-Power, Dual Operational Amplifiers, DIP-8/SOIC-8/TO-99-8"
+			(at 167.64 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "a7f2351e-95b6-4e7b-9ef4-8b8b41c3fb03")
+		)
+		(pin "6"
+			(uuid "3427fb74-3a79-4a8c-8aba-192fb1f28e40")
+		)
+		(pin "3"
+			(uuid "ee54e81a-0e7f-4122-ba90-47011f5fccc1")
+		)
+		(pin "5"
+			(uuid "df0edcf4-c20f-49ef-a9e4-a3352da40f70")
+		)
+		(pin "2"
+			(uuid "d2b7ec21-0fb4-4505-9667-29c209ec6da6")
+		)
+		(pin "1"
+			(uuid "e420f192-8843-4f32-bb4c-ef637017b98f")
+		)
+		(pin "8"
+			(uuid "1240a416-b62a-4824-b68e-2eaeba4c82da")
+		)
+		(pin "4"
+			(uuid "63a1c3b6-41db-4832-8994-7f8986b2a99c")
+		)
+		(instances
+			(project "attenuator_v3"
+				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
+					(reference "U10")
+					(unit 2)
+				)
+				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/1a7bf377-7f00-438c-adfc-21aee592535f"
+					(reference "U9")
+					(unit 2)
+				)
+				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/7d1c109f-896e-4f0d-8281-fce3c7ca2498"
+					(reference "U8")
+					(unit 2)
+				)
+				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
+					(reference "U11")
+					(unit 2)
+				)
+				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
+					(reference "U12")
+					(unit 2)
 				)
 			)
 		)
@@ -9860,10 +9926,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "#PWR077")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "#PWR074")
 					(unit 1)
@@ -9878,10 +9940,6 @@
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
 					(reference "#PWR075")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "#PWR078")
 					(unit 1)
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
@@ -10150,10 +10208,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "R43")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "R19")
 					(unit 1)
@@ -10170,114 +10224,8 @@
 					(reference "R27")
 					(unit 1)
 				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "R51")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
 					(reference "R35")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 201.93 81.28 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "dca7fec7-b9ba-43c3-9413-dc51d50f1a25")
-		(property "Reference" "#PWR089"
-			(at 201.93 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 201.93 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 201.93 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 201.93 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 201.93 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a755aebd-b20e-4fee-8114-f2a98e041a47")
-		)
-		(instances
-			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "#PWR0107")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
-					(reference "#PWR092")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/1a7bf377-7f00-438c-adfc-21aee592535f"
-					(reference "#PWR090")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/7d1c109f-896e-4f0d-8281-fce3c7ca2498"
-					(reference "#PWR089")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
-					(reference "#PWR0105")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "#PWR0108")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
-					(reference "#PWR0106")
 					(unit 1)
 				)
 			)
@@ -10542,10 +10490,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "R48")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "R24")
 					(unit 1)
@@ -10562,114 +10506,8 @@
 					(reference "R32")
 					(unit 1)
 				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "R56")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
 					(reference "R40")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VCC")
-		(at 201.93 66.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e0aa843a-c8e7-4111-a3f9-c36f1d2d2465")
-		(property "Reference" "#PWR079"
-			(at 201.93 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VCC"
-			(at 201.93 60.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 201.93 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 201.93 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 201.93 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7bdd73fd-8620-452b-af00-71411ad2176d")
-		)
-		(instances
-			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "#PWR084")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
-					(reference "#PWR081")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/1a7bf377-7f00-438c-adfc-21aee592535f"
-					(reference "#PWR080")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/7d1c109f-896e-4f0d-8281-fce3c7ca2498"
-					(reference "#PWR079")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
-					(reference "#PWR082")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "#PWR085")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
-					(reference "#PWR083")
 					(unit 1)
 				)
 			)
@@ -10746,10 +10584,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "#PWR038")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "#PWR035")
 					(unit 1)
@@ -10764,10 +10598,6 @@
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
 					(reference "#PWR036")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "#PWR039")
 					(unit 1)
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
@@ -11037,10 +10867,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "R45")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "R21")
 					(unit 1)
@@ -11055,10 +10881,6 @@
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
 					(reference "R29")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "R53")
 					(unit 1)
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
@@ -11328,10 +11150,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "R112")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "R109")
 					(unit 1)
@@ -11346,10 +11164,6 @@
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
 					(reference "R110")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "R113")
 					(unit 1)
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
@@ -11619,10 +11433,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "R41")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "R17")
 					(unit 1)
@@ -11639,134 +11449,8 @@
 					(reference "R25")
 					(unit 1)
 				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "R49")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
 					(reference "R33")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Amplifier_Operational:MCP6022")
-		(at 133.35 72.39 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "eb2dffb4-f882-4a95-85ee-3bb93bda7caa")
-		(property "Reference" "U1"
-			(at 133.35 62.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MCP6022"
-			(at 133.35 64.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 133.35 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://ww1.microchip.com/downloads/en/devicedoc/20001685e.pdf"
-			(at 133.35 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Dual Operational Amplifiers, Rail-to-Rail Input/Output, DIP-8/SOIC-8/TSSOP-8"
-			(at 133.35 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "8"
-			(uuid "3c05b0b1-ce81-42c3-8da3-f5c53e562660")
-		)
-		(pin "3"
-			(uuid "e665295b-702a-487f-9f15-68ca9b6223ff")
-		)
-		(pin "7"
-			(uuid "5ff1fc14-f3b2-4330-a8bb-00a7e177b837")
-		)
-		(pin "4"
-			(uuid "560c3cef-df00-4e99-9fb7-ce6ee078f487")
-		)
-		(pin "2"
-			(uuid "7216a463-908b-4e46-ae21-1750e0dd0f15")
-		)
-		(pin "6"
-			(uuid "e9d050fc-e285-4020-a6e3-ad2ee6d09abb")
-		)
-		(pin "5"
-			(uuid "bb1bde54-0464-4b06-a2f7-c12b7e3ce94a")
-		)
-		(pin "1"
-			(uuid "e2f5f04e-7b03-4a38-bbff-23cb9d4a299e")
-		)
-		(instances
-			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "U6")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
-					(reference "U3")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/1a7bf377-7f00-438c-adfc-21aee592535f"
-					(reference "U2")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/7d1c109f-896e-4f0d-8281-fce3c7ca2498"
-					(reference "U1")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
-					(reference "U4")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "U7")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
-					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -11843,10 +11527,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "#PWR031")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "#PWR028")
 					(unit 1)
@@ -11861,10 +11541,6 @@
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
 					(reference "#PWR029")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "#PWR032")
 					(unit 1)
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
@@ -12133,10 +11809,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "R44")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "R20")
 					(unit 1)
@@ -12151,10 +11823,6 @@
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
 					(reference "R28")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "R52")
 					(unit 1)
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
@@ -12324,10 +11992,6 @@
 		)
 		(instances
 			(project "attenuator_v3"
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/11c19aee-e812-4260-b998-638267325e67"
-					(reference "K11")
-					(unit 1)
-				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/12a6a085-98d6-430f-a99c-5d62644bf1ce"
 					(reference "K5")
 					(unit 1)
@@ -12342,10 +12006,6 @@
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/93cbe58a-6055-47b6-b561-480b5ead56e6"
 					(reference "K7")
-					(unit 1)
-				)
-				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/b54a8c12-6fdc-454a-8e93-3d101cffe276"
-					(reference "K13")
 					(unit 1)
 				)
 				(path "/28bcb954-96e6-4b8d-aa5e-2169ed7978aa/bcd4fcc6-5c15-467b-9f46-59cd1b01f438"
